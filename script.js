@@ -1,4 +1,3 @@
-// ===== minimal, beginner-friendly =====
 const svgNS = "http://www.w3.org/2000/svg";
 const clamp = (v, a, b) => Math.min(b, Math.max(a, v));
 const state = {

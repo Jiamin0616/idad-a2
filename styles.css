@@ -210,7 +210,6 @@ body {
 }
 
 /* liquid rects are clipped; colors set via JS */
-
 /* step ring (shows only when selected) */
 .ring {
   position: absolute;
